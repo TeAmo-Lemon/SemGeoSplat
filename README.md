@@ -106,4 +106,6 @@ The scene selector covers nine scenes. Each reference thumbnail selects a styliz
 
 Open [docs/index.html](docs/index.html) directly, or run `python -m http.server 8000` from the repository root and visit `http://localhost:8000/docs/`.
 
-The implementation builds on the Graphdeco reconstruction code, gsplat rasterization and DINOv3 features. The gallery uses scenes from Mip-NeRF 360, LLFF, and Tanks and Temples. Upstream reconstruction evaluation is available through `metrics.py` and `full_eval.py`. The repository retains the Graphdeco license. [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) · [gsplat](https://github.com/nerfstudio-project/gsplat) · [DINOv3](https://github.com/facebookresearch/dinov3) · [License](LICENSE.md)
+The implementation builds on the Graphdeco reconstruction code, gsplat rasterization and DINOv3 features. The gallery uses scenes from Mip-NeRF 360, LLFF, and Tanks and Temples. Upstream reconstruction evaluation is available through `metrics.py` and `full_eval.py`. [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) · [gsplat](https://github.com/nerfstudio-project/gsplat) · [DINOv3](https://github.com/facebookresearch/dinov3)
+
+SemGeoSplat is available for non-commercial research and evaluation under the [SemGeoSplat Research License](LICENSE.md). The [Gaussian-Splatting License](LICENSES/Gaussian-Splatting.md) also applies to the underlying 3DGS code and its derivatives. See the [third-party notices](LICENSES/THIRD_PARTY.md) for bundled components.
